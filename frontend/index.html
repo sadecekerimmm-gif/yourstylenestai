@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>YourStyle AI</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<h1>YourStyle AI</h1>
+
+<input id="username" placeholder="username">
+<input id="password" type="password" placeholder="password">
+<button onclick="login()">Login</button>
+
+<hr>
+
+<select id="category">
+<option value="top">Top</option>
+<option value="bottom">Bottom</option>
+<option value="shoes">Shoes</option>
+</select>
+
+<input id="color" placeholder="color">
+<input id="season" placeholder="season">
+
+<button onclick="addItem()">Add Item</button>
+<button onclick="generateOutfit()">Generate Outfit</button>
+
+<div id="result"></div>
+
+<script src="js/api.js"></script>
+</body>
+</html>
